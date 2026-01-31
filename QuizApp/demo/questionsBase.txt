@@ -1,0 +1,39 @@
+What is the correct syntax to declare a variable in Java?
+int x = 5;, x = 5;, var x = 5;, Integer x = 5;
+int x = 5;
+
+Which keyword is used to define a class in Java?
+class, interface, struct, object
+class
+
+What is the default value of an int variable in Java?
+0, 1, null, undefined
+0
+
+Which of the following is NOT a primitive data type in Java?
+int, String, boolean, double
+String
+
+What is the output of 'System.out.println(5 + "5");'?
+10, 55, "55", Error
+"55"
+
+Which method is the entry point of a Java program?
+main(), start(), init(), run()
+main()
+
+What is the purpose of the 'static' keyword in Java?
+To define a constant, To allow method overriding, To create a class-level variable or method, To prevent inheritance
+To create a class-level variable or method
+
+Which collection class allows duplicate elements?
+ArrayList, HashSet, TreeSet, HashMap
+ArrayList
+
+What does the 'final' keyword mean in Java?
+The variable cannot be changed, The method cannot be overridden, The class cannot be extended, All of the above
+All of the above
+
+Which exception is thrown when dividing an integer by zero?
+ArithmeticException, NullPointerException, ArrayIndexOutOfBoundsException, IllegalArgumentException
+ArithmeticException
